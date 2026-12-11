@@ -3,16 +3,13 @@
 #include <SPI.h>
 #include <MFRC522.h>
 #include <ESP32Servo.h>
+#include "secrets.h" // copy secrets.example.h to secrets.h and fill it in
 
 
-const char* ssid     = "REMOVED";     // Enter SSID name of your wifi router
-const char* password = "REMOVED";    // Enter password of your wifi router
+const char* ssid     = WIFI_SSID;     // Enter SSID name of your wifi router
+const char* password = WIFI_PASSWORD;    // Enter password of your wifi router
 
-#define API_KEY "REMOVED"
-#define DATABASE_URL "REMOVED"
 
-#define USER_EMAIL "REMOVED"
-#define USER_PASSWORD "REMOVED"
 
 #define ledpin1 25
 #define ledpin2 26
